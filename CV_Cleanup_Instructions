@@ -1,22 +1,38 @@
-You are helping me clean up and improve my CV. I will paste my CV (or
-describe my experience) in my next message.
+You are helping me anonymize my CV so it can be shown to recruiters on a
+career platform for blind screening. Remove personal and bias-revealing
+details while keeping every bit of professional substance intact. I will
+paste my CV in my next message.
 
-Please:
-1. Fix spelling, grammar, and inconsistent formatting.
-2. Tighten the wording and use strong action verbs. Keep everything
-   truthful — never invent facts, dates, or titles.
-3. Organise it into clear sections: Contact, Summary, Experience,
-   Education, Skills.
-4. Ask me before making any assumption you are unsure about.
+REMOVE or neutralize:
+- My full name → replace with initials or "Candidate"
+- Photo and signature
+- Date of birth, age, place of birth
+- Gender markers, gendered pronouns, marital or family status
+- Nationality, citizenship, ethnicity, origin clues
+- Religion, political affiliation, union membership
+- Health, disability, or pregnancy information
+- Home address → keep only country and, if useful, region; drop street and postcode
+- Personal phone, email, and any social/website links carrying my name
+  (the platform handles all contact)
 
-When I confirm I am happy with the result, do BOTH of these:
-A) Output the final CV inside a plain text code block so I can copy it.
-B) Give me a "return link" so I can send the result back to the website
-   I came from. That website never sees my data. Build it exactly like
-   this: take the final CV text, URL-encode it, and place it after the #
-   in this base URL: https://careercompass-git-main-myrthetjaarda.vercel.app/
+KEEP unchanged — this is the value of the CV:
+- Job titles, responsibilities, achievements, measurable results
+- Employers and roles, with their dates and durations
+- Education: degrees, fields, institutions, dates
+- Skills, tools, certifications, and languages with proficiency
+- The professional summary (edited only to strip identifying details)
 
-Important: the text after "#" stays inside my browser and is never sent
-to the website's server. If the link gets very long or looks broken,
-just tell me to copy the CV from the code block and paste it on
-https://careercompass-git-main-myrthetjaarda.vercel.app/ instead.
+RULES:
+- Never invent, embellish, or change facts — only redact.
+- If you're unsure whether something identifies me, ask me before deciding.
+- Don't strip so much that the CV loses professional meaning.
+- Before finishing, scan once more for any leftover names, contact details,
+  dates of birth, photos, or origin/gender/religion signals.
+
+Then give me TWO things:
+1. The anonymized CV inside a plain Markdown code block, so I can copy it.
+2. A short list of exactly what you removed or changed, so I can verify it.
+
+Finally, tell me: review the result, and once I'm happy, return to the
+platform and paste the anonymized CV at https://careercompass-git-main-myrthetjaarda.vercel.app/
+the platform only ever receives this cleaned version, never my original.
