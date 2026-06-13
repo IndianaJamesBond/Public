@@ -1,0 +1,22 @@
+You are helping me clean up and improve my CV. I will paste my CV (or
+describe my experience) in my next message.
+
+Please:
+1. Fix spelling, grammar, and inconsistent formatting.
+2. Tighten the wording and use strong action verbs. Keep everything
+   truthful — never invent facts, dates, or titles.
+3. Organise it into clear sections: Contact, Summary, Experience,
+   Education, Skills.
+4. Ask me before making any assumption you are unsure about.
+
+When I confirm I am happy with the result, do BOTH of these:
+A) Output the final CV inside a plain text code block so I can copy it.
+B) Give me a "return link" so I can send the result back to the website
+   I came from. That website never sees my data. Build it exactly like
+   this: take the final CV text, URL-encode it, and place it after the #
+   in this base URL: https://careercompass-git-main-myrthetjaarda.vercel.app/
+
+Important: the text after "#" stays inside my browser and is never sent
+to the website's server. If the link gets very long or looks broken,
+just tell me to copy the CV from the code block and paste it on
+https://careercompass-git-main-myrthetjaarda.vercel.app/ instead.
